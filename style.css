@@ -1,0 +1,317 @@
+/* Variabel Warna */
+:root {
+  --primary: #166534;
+  --accent: #22c55e;
+  --secondary: #dcfce7;
+  --background: #f4f8f5;
+  --white: #ffffff;
+  --text: #1f2937;
+  --muted: #64748b;
+  --border: #dce7df;
+}
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: var(--secondary);
+  color: var(--text);
+  line-height: 1.7;
+}
+
+a {
+  text-decoration: none;
+  color: var(--primary);
+  transition: 0.2s ease;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+hr {
+  display: none;
+}
+
+/* Navigasi */
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: var(--primary);
+  padding: 20px 5%;
+  text-align: center;
+  font-size: 0;
+}
+
+nav a {
+  display: inline-block;
+  color: var(--white);
+  font-size: 15px;
+  font-weight: 500;
+  padding: 10px 18px;
+  border-radius: 6px;
+}
+
+nav a:hover {
+  background-color: var(--secondary);
+  color: var(--primary);
+}
+
+/* Konten Utama */
+main {
+  max-width: 1100px;
+  margin: auto;
+  padding: 40px 24px;
+}
+
+section {
+  background-color: var(--white);
+  padding: 40px;
+  margin-bottom: 28px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+}
+
+section h2 {
+  font-size: 28px;
+  color: var(--primary);
+  margin-bottom: 20px;
+}
+
+section h2::after {
+  content: "";
+  display: block;
+  width: 45px;
+  height: 4px;
+  background-color: var(--accent);
+  margin-top: 8px;
+  border-radius: 4px;
+}
+
+/* Profil */
+#profil {
+  text-align: center;
+  background-color: var(--primary);
+  color: var(--white);
+  padding: 70px 24px;
+  border: none;
+}
+
+#profil img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid var(--secondary);
+  margin: 0 auto 20px;
+}
+
+#profil h1 {
+  font-size: 42px;
+  margin-bottom: 8px;
+}
+
+#profil p {
+  color: var(--secondary);
+  font-size: 17px;
+  margin-bottom: 24px;
+}
+
+#profil a {
+  display: inline-block;
+  background-color: var(--white);
+  color: var(--primary);
+  padding: 12px 26px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+#profil a:hover {
+  background-color: var(--secondary);
+}
+
+/* Tentang Saya */
+#tentang p {
+  font-size: 16px;
+  color: var(--muted);
+  max-width: 850px;
+}
+
+/* Karya */
+#karya {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+#karya h2 {
+  grid-column: 1 / -1;
+  margin-bottom: 0;
+}
+
+#karya article {
+  background-color: var(--background);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 18px;
+  transition: 0.2s ease;
+}
+
+#karya article:hover {
+  border-color: var(--accent);
+  transform: translateY(-5px);
+}
+
+#karya article img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+#karya article h3 {
+  color: var(--primary);
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+#karya article p {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+/* Skills */
+#skills ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  list-style: none;
+}
+
+#skills li {
+  background-color: var(--secondary);
+  color: var(--primary);
+  font-size: 15px;
+  font-weight: 600;
+  padding: 12px 22px;
+  border-radius: 8px;
+  transition: 0.2s ease;
+}
+
+#skills li:hover {
+  background-color: var(--primary);
+  color: var(--white);
+}
+
+/* Kontak */
+#kontak p {
+  padding: 14px 18px;
+  background-color: var(--background);
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+#kontak p:last-child {
+  margin-bottom: 0;
+}
+
+#kontak a {
+  font-weight: 600;
+}
+
+#kontak a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+footer {
+  background-color: var(--primary);
+  color: var(--white);
+  text-align: center;
+  padding: 24px;
+  font-size: 14px;
+}
+
+/* Responsif Tablet */
+@media (max-width: 768px) {
+  #karya {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  section {
+    padding: 28px;
+  }
+
+  #profil h1 {
+    font-size: 34px;
+  }
+
+  nav a {
+    padding: 8px 12px;
+    font-size: 14px;
+  }
+}
+
+/* Responsif Smartphone */
+@media (max-width: 480px) {
+  main {
+    padding: 20px 14px;
+  }
+
+  nav {
+    padding: 10px 5px;
+  }
+
+  nav a {
+    padding: 8px;
+    font-size: 12px;
+  }
+
+  section {
+    padding: 22px;
+    border-radius: 10px;
+  }
+
+  section h2 {
+    font-size: 23px;
+  }
+
+  #profil {
+    padding: 45px 20px;
+  }
+
+  #profil h1 {
+    font-size: 28px;
+  }
+
+  #profil p {
+    font-size: 14px;
+  }
+
+  #karya {
+    grid-template-columns: 1fr;
+  }
+
+  #skills li {
+    font-size: 13px;
+    padding: 10px 16px;
+  }
+
+  #kontak p {
+    overflow-wrap: anywhere;
+    font-size: 14px;
+  }
+}
